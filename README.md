@@ -48,9 +48,9 @@ IBM HR Analytics Employee Attrition & Performance, available on Kaggle: [paste t
 
 ## Screenshots
 
-![KPI cards](screenshots/kpi.png)
+![KPI cards](kpi.png)
 
-![Overview dashboard](screenshots/overview.png)
+![Overview dashboard](DashBoard.png)
 
 ## How to open
 
