@@ -14,29 +14,32 @@ An interactive Power BI dashboard that analyses employee attrition for 1,470 emp
 
 ## Dashboard overview
 
-The dashboard has KPI cards at the top, with slicers for department and gender. Charts compare attrition across:
+The Overview page has KPI cards across the top, with slicers for department (Human Resources, Research & Development, and Sales) and gender. Charts below compare attrition across:
 
-- Education field (donut chart)
+- Education field (pie chart)
 - Job role (bar chart)
 - Age group (column chart)
 - Business travel (bar chart)
 - Years at company (line chart)
 
-A table shows job satisfaction levels (1 to 4) for each job role.
+A table shows job satisfaction levels (1 to 4) for each job role, with totals.
+
+A separate Overtime page compares attrition for employees who work overtime and those who don't.
 
 ## Key findings
 
-- Employees under 30 have the highest attrition, at about 27.9%, compared with about 14.3% for ages 30 to 39 and 10.9% for ages 40 and over.
+- Sales has the highest department attrition, at 20.63%.
+- Employees under 30 have the highest attrition by age group, at about 27.9%, compared with about 14.3% for ages 30 to 39 and about 10.9% for ages 40 and over.
 - Sales Representatives have the highest attrition by job role, at about 39.8%.
-- Employees who travel frequently leave at about 24.9%, compared with about 15.0% for those who travel rarely and 8.0% for those who don't travel.
-- [Add your overtime finding here, e.g. employees who work overtime leave at X%, compared with Y% for those who don't.]
+- Employees who travel frequently leave at about 24.9%, compared with about 15.0% for those who travel rarely and about 8.0% for those who don't travel.
+- Employees who work overtime leave at X%, compared with Y% for those who don't.
 
 ## Approach
 
 1. **Data cleaning (Power Query):** Checked data types, removed columns with a single value, and created a Department lookup table.
 2. **Data model:** Built a star schema with a one-to-many relationship between Department and employee records.
 3. **Calculations (DAX):** Created measures for total employees, attrition count, attrition rate, and average age.
-4. **Visualisation:** Designed a single-page overview with interactive slicers, plus separate pages for overtime and job role.
+4. **Visualisation:** Designed an Overview page with interactive slicers and a separate Overtime page.
 
 ## Tools
 
